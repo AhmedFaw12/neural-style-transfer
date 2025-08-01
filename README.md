@@ -1,6 +1,6 @@
 # 🎨 Neural Style Transfer with PyTorch
 
-This project implements Neural Style Transfer using a pre-trained VGG19 model in PyTorch. It combines the content of one image with the style of another to generate artistic results. Includes both classical and fast style transfer approaches with support for custom images and saving styled outputs.
+This project implements Neural Style Transfer using a pre-trained VGG19 model in PyTorch. It combines the content of one image with the style of another to generate artistic results. Includes classical style transfer approache with support for custom images and saving styled outputs.
 
 ---
 
